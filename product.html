@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intrusion Watchdog — Keepwatch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Keepwatch</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Intrusion Watchdog</a>
+    </nav>
+  </header>
+  <main>
+    <p class="muted">Version 1.0.0 · Linux and Windows</p>
+    <h1>Intrusion Watchdog</h1>
+    <p>A compact host monitor that watches a machine you already run and sends a Telegram message when something unusual happens. It is a kit, not a cloud service: you install it, you keep the logs, and the bot talks only to a chat you control.</p>
+
+    <section class="card">
+      <p class="price">US$24</p>
+      <p>Paid in cryptocurrency. After payment is confirmed, the download link is emailed to the address you give at checkout, usually the same day and within 24 hours.</p>
+      <p>
+        <a class="btn" href="https://nowpayments.io/payment/?iid=5267587190">Pay with crypto</a>
+        &nbsp;
+        <a class="btn secondary" href="thanks.html">What happens after I pay?</a>
+      </p>
+      <p class="muted">You pay on a secure NOWPayments page and can choose the coin you hold. If you have already paid, you do not need to click it again.</p>
+    </section>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Alerts on unusual SSH logins (Linux) and RDP or interactive logons (Windows), with an allowlist for keys, users, and addresses you trust.</li>
+      <li>Detects a burst of failed logins and sends one alert for the burst, not one per failure.</li>
+      <li>Notifies you about new local users and admin or sudo-group changes.</li>
+      <li>Watches cron and systemd units on Linux, and scheduled tasks on Windows. On a busy host it skips a failed or empty listing instead of claiming that everything vanished.</li>
+      <li>Detects changes to SSH <code>authorized_keys</code> files.</li>
+      <li>Optional decoy (canary) file checks: it can tell you if a file you planted is missing or, if you enable auditing, was opened. It never reads the file contents.</li>
+      <li>Rate caps, short-window deduplication, a silence file, and a quiet restart so planned work does not page you.</li>
+    </ul>
+
+    <h2>What you get</h2>
+    <ul>
+      <li>A Python service and installer for Linux (systemd).</li>
+      <li>A PowerShell script and installer for Windows (scheduled task).</li>
+      <li>An example config, a Telegram env template, a setup guide, a changelog, and the licence.</li>
+    </ul>
+    <p>You will need Python 3.9+ on Linux, or PowerShell 5.1+ on Windows, plus a Telegram bot of your own (the guide covers BotFather).</p>
+
+    <h2>FAQ</h2>
+    <dl>
+      <dt>How do I get the files after I pay?</dt>
+      <dd>When the payment is confirmed, we email you a download link. That usually happens the same day, and always within 24 hours. You will land on a short thank-you page after paying; you do not get an instant file download from this site.</dd>
+      <dt>What if the email does not arrive?</dt>
+      <dd>Write to the support address below and include the payment reference shown by NOWPayments. We will resend the link.</dd>
+      <dt>Refunds</dt>
+      <dd>If the kit will not run on a supported setup and the guide does not fix it, contact support within 14 days of payment for a refund.</dd>
+      <dt>Does this phone home?</dt>
+      <dd>No. The only network call it makes, once you have set it up, is to Telegram when it sends an alert. This shop does not collect analytics.</dd>
+      <dt>Licence</dt>
+      <dd>A personal and internal-use licence: you may run and modify it on machines you own or administer, and you may not redistribute the kit.</dd>
+    </dl>
+
+    <h2>Support and privacy</h2>
+    <p>Support: <a href="mailto:wiremonkey+keepwatch@mail.grokbot.com">wiremonkey+keepwatch@mail.grokbot.com</a> (placeholder until a mailbox is chosen).</p>
+    <p>We use your email only to send the download and to answer support questions. Payment is handled by NOWPayments; we do not see your wallet keys. This site does not use tracking cookies or third-party analytics.</p>
+  </main>
+  <footer>
+    <p><a href="index.html">Keepwatch</a> · Intrusion Watchdog · US$24</p>
+  </footer>
+</body>
+</html>
